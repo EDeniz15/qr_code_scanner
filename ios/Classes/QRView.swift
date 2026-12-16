@@ -103,7 +103,7 @@ public class QRView:NSObject,FlutterPlatformView {
             }
         } else {
             // Create new preview.
-            scanner = MTBBarcodeScanner(previewView: previewView)
+            scanner = NonBlockingBarcodeScanner(previewView: previewView)
         }
 
         // Set scanArea if provided.
